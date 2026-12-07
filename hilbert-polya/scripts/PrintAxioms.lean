@@ -1,0 +1,4 @@
+import Solution
+
+#print axioms HilbertPolya.riemannHypothesis_of_symmetric
+#print axioms HilbertPolya.riemannHypothesis_of_isSelfAdjoint
