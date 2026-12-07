@@ -21,8 +21,9 @@ every `s` with `riemannZeta s = 0` that is not a trivial zero `-2, -4, -6, …` 
 `s = 1` has `s.re = 1/2`. The hypotheses quantify over exactly the same set of `s`.
 
 * `riemannHypothesis_of_symmetric` takes a symmetric linear operator `T` on any complex inner
-  product space `E`, which need not be complete. An unbounded operator fits this form by taking
-  `E` to be its domain.
+  product space `E`, which need not be complete. An unbounded symmetric operator fits this form
+  once it is restricted to a subspace of its domain that it maps into itself and that contains
+  the eigenvectors, for example their span. Its whole domain need not be such a subspace.
 * `riemannHypothesis_of_isSelfAdjoint` takes a self-adjoint, possibly unbounded, operator `A` on
   a complex Hilbert space `H`, in Mathlib's sense for partially defined operators
   (`A : H →ₗ.[ℂ] H` with `A† = A`), with eigenvectors taken in its domain.

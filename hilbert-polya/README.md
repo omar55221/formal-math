@@ -10,7 +10,7 @@ This is the easy direction of the Hilbert–Pólya idea, and it is not progress 
 
 | Lean name | Hypothesis on the operator |
 |---|---|
-| `HilbertPolya.riemannHypothesis_of_symmetric` | `T : E →ₗ[ℂ] E` is symmetric (`⟪T x, y⟫ = ⟪x, T y⟫`) on a complex inner product space `E`, which need not be complete. An unbounded operator fits by taking `E` to be its domain. |
+| `HilbertPolya.riemannHypothesis_of_symmetric` | `T : E →ₗ[ℂ] E` is symmetric (`⟪T x, y⟫ = ⟪x, T y⟫`) on a complex inner product space `E`, which need not be complete. An unbounded symmetric operator fits once it is restricted to a subspace of its domain that it maps into itself and that contains the eigenvectors, such as their span. Its whole domain need not be such a subspace. |
 | `HilbertPolya.riemannHypothesis_of_isSelfAdjoint` | `A : H →ₗ.[ℂ] H` is a partially defined operator on a complex Hilbert space with `IsSelfAdjoint A`, that is `A† = A` in Mathlib's sense, with eigenvectors in its domain. |
 
 In both, each nontrivial zero `s` must give a nonzero eigenvector with eigenvalue `(s - 1/2)/i`.
